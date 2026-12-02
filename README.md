@@ -1,6 +1,6 @@
 <!-- Victor Kangombe · github.com/leonel-the13 -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0B3D2E,100:00FF41&height=220&section=header&text=Victor%20Kangombe&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%C2%B7%20Infrastructure%20%26%20Security&descSize=18&descAlignY=58&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3D2E,100:00FF41&height=200&section=header&text=Victor%20Kangombe&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20-%20Infrastructure%20and%20Security&descSize=18&descAlignY=60" width="100%"/>
 
 <div align="center">
 
@@ -59,35 +59,35 @@ Write code that works — then make it observable, secure and ready for real use
 <table>
 <tr>
 <td align="center" width="33%">
-<h1>🥇</h1>
+<h3>🥇</h3>
 <b>Cyber Drill<br/>AfricaCERT & SADC</b><br/>
 <sub>CTF · International · 2026</sub><br/>
 <sub>Team 1st + individual 1st</sub>
 </td>
 <td align="center" width="33%">
-<h1>🥇</h1>
+<h3>🥇</h3>
 <b>Hackathon<br/>OSTJA</b><br/>
 <sub>National · 2026</sub>
 </td>
 <td align="center" width="33%">
-<h1>🥈</h1>
+<h3>🥈</h3>
 <b>ANGOTIC<br/>Hackathon</b><br/>
 <sub>National · 2026</sub>
 </td>
 </tr>
 <tr>
 <td align="center">
-<h1>🥈</h1>
+<h3>🥈</h3>
 <b>Africell<br/>Code Fast</b><br/>
 <sub>National · 2025</sub>
 </td>
 <td align="center">
-<h1>🥉</h1>
+<h3>🥉</h3>
 <b>NASA Space Apps<br/>Challenge</b><br/>
 <sub>National · 2025</sub>
 </td>
 <td align="center">
-<h1>🥉</h1>
+<h3>🥉</h3>
 <b>ISPTEC Programming<br/>Competition</b><br/>
 <sub>University · 2024</sub>
 </td>
@@ -118,7 +118,6 @@ Write code that works — then make it observable, secure and ready for real use
 A skills lab for ISPTEC students: learning tracks, practice rooms graded on the server, exams, rankings and a case marathon.
 
 [![live](https://img.shields.io/badge/live-lab.lumenao.tech-00FF41?style=flat-square&labelColor=0D1117)](https://lab.lumenao.tech)
-[![code](https://img.shields.io/badge/code-lumen--pregao-181717?style=flat-square&logo=github)](https://github.com/leonel-the13/lumen-pregao)
 
 </td>
 </tr>
@@ -209,8 +208,6 @@ Campaign website for the AE-ISPTEC 2026–2028 student union elections — desig
 <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=leonel-the13&theme=github_dark" />
 <img height="165" src="https://streak-stats.demolab.com?user=leonel-the13&theme=chartreuse-dark&background=0D1117&hide_border=true" />
 
-<img width="100%" src="https://ghchart.rshah.org/00c853/leonel-the13" />
-
 </div>
 
 ---
@@ -224,4 +221,4 @@ victor@luanda:~$ ./contact --open-to security,infrastructure,backend
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,50:0B3D2E,100:0D1117&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,100:0B3D2E&height=110&section=footer" width="100%"/>
