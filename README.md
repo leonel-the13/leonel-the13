@@ -1,6 +1,6 @@
 <!-- Victor Kangombe · github.com/leonel-the13 -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3D2E,100:00FF41&height=200&section=header&text=Victor%20Kangombe&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20-%20Infrastructure%20and%20Security&descSize=18&descAlignY=60" width="100%"/>
+<p align="center"><a href="https://victor-kangombe.me"><img src="./assets/header.svg" width="100%" alt="Victor Kangombe — Software Engineer · Infrastructure &amp; Security"/></a></p>
 
 <div align="center">
 
@@ -13,44 +13,17 @@
 
 </div>
 
----
+<p align="center"><img src="./assets/divider.svg" width="100%"/></p>
 
-```console
-victor@luanda:~$ whoami
-victor-kangombe — software engineer, luanda, angola 🇦🇴
+<p align="center"><img src="./assets/terminal.svg" width="90%" alt="whoami · about.yaml"/></p>
 
-victor@luanda:~$ cat about.yaml
-role:        Software Engineer @ C Software & Solutions
-studying:    42 Luanda Advanced — DevOps & Security  ·  BSc Computer Engineering @ ISPTEC
-building:    Beeznoo — equipment rental marketplace for Luanda (live at beeznoo.ao)
-loves:       [backend APIs, containers, dashboards that turn red before users notice, CTFs]
-speaks:      [Portuguese (native), English (B2)]
-open_to:     security · infrastructure · backend roles
-
-victor@luanda:~$ echo $MOTTO
-Write code that works — then make it observable, secure and ready for real users.
-```
-
----
+<p align="center"><img src="./assets/divider.svg" width="100%"/></p>
 
 ## 🔁 The loop I work in
 
-<div align="center">
+<p align="center"><img src="./assets/loop.svg" width="100%" alt="build → ship → observe → secure"/></p>
 
-```
-   ┌──────────┐      ┌──────────────┐      ┌───────────┐      ┌─────────────┐
-   │  BUILD   │ ───▶ │    SHIP      │ ───▶ │  OBSERVE  │ ───▶ │   SECURE    │
-   │ Java ·   │      │ Docker ·     │      │ Prometheus│      │ hardening · │
-   │ Spring · │      │ NGINX ·      │      │ Grafana · │      │ OWASP ·     │
-   │ NestJS   │      │ GitHub CI    │      │ alerts    │      │ DevSecOps   │
-   └──────────┘      └──────────────┘      └───────────┘      └──────┬──────┘
-        ▲                                                            │
-        └─────────────────── lessons from production ◀───────────────┘
-```
-
-</div>
-
----
+<p align="center"><img src="./assets/divider.svg" width="100%"/></p>
 
 ## 🏆 Trophy shelf
 
@@ -98,7 +71,7 @@ Write code that works — then make it observable, secure and ready for real use
 
 </div>
 
----
+<p align="center"><img src="./assets/divider.svg" width="100%"/></p>
 
 ## 🚀 Shipped & live
 
@@ -158,7 +131,7 @@ Campaign website for the AE-ISPTEC 2026–2028 student union elections — desig
 </tr>
 </table>
 
----
+<p align="center"><img src="./assets/divider.svg" width="100%"/></p>
 
 ## 🧰 Labs, tools & systems
 
@@ -175,7 +148,7 @@ Campaign website for the AE-ISPTEC 2026–2028 student union elections — desig
 
 <div align="center"><sub>More case studies on <a href="https://victor-kangombe.me"><b>victor-kangombe.me</b></a></sub></div>
 
----
+<p align="center"><img src="./assets/divider.svg" width="100%"/></p>
 
 ## 🛠️ Toolbox
 
@@ -199,7 +172,7 @@ Campaign website for the AE-ISPTEC 2026–2028 student union elections — desig
 
 </div>
 
----
+<p align="center"><img src="./assets/divider.svg" width="100%"/></p>
 
 ## 📊 Activity
 
@@ -210,7 +183,7 @@ Campaign website for the AE-ISPTEC 2026–2028 student union elections — desig
 
 </div>
 
----
+<p align="center"><img src="./assets/divider.svg" width="100%"/></p>
 
 <div align="center">
 
@@ -221,4 +194,4 @@ victor@luanda:~$ ./contact --open-to security,infrastructure,backend
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,100:0B3D2E&height=110&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,100:0B3D2E&height=110&section=footer&animation=twinkling" width="100%"/>

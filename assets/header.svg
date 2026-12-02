@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050807"/>
+      <stop offset="0.55" stop-color="#0A1A12"/>
+      <stop offset="1" stop-color="#062B1A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.45" r="0.55">
+      <stop offset="0" stop-color="#00FF41" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#00FF41" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#00FF41" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <filter id="neon" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#00FF41" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#00FF41" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#00FF41" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="320" rx="18"/></clipPath>
+    <clipPath id="typeClip">
+      <rect x="280" y="200" height="50" width="0">
+        <animate attributeName="width" values="0;0;640;640;0" keyTimes="0;0.08;0.45;0.92;1" dur="9s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.6 1;0 0 1 1;0.4 0 0.6 1"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="0 40" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <rect width="1200" height="320" fill="url(#glow)"/>
+
+    <!-- binary rain -->
+    <g font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="14" fill="#00FF41">
+      <text x="40"   y="0" opacity="0.25"><tspan x="40" dy="18">1</tspan><tspan x="40" dy="18">0</tspan><tspan x="40" dy="18">1</tspan><tspan x="40" dy="18">1</tspan><tspan x="40" dy="18">0</tspan><tspan x="40" dy="18">1</tspan><animateTransform attributeName="transform" type="translate" from="0 -140" to="0 340" dur="6s" repeatCount="indefinite"/></text>
+      <text x="120"  y="0" opacity="0.15"><tspan x="120" dy="18">0</tspan><tspan x="120" dy="18">1</tspan><tspan x="120" dy="18">0</tspan><tspan x="120" dy="18">0</tspan><tspan x="120" dy="18">1</tspan><animateTransform attributeName="transform" type="translate" from="0 -120" to="0 340" dur="8s" begin="-3s" repeatCount="indefinite"/></text>
+      <text x="210"  y="0" opacity="0.2"><tspan x="210" dy="18">{</tspan><tspan x="210" dy="18">;</tspan><tspan x="210" dy="18">}</tspan><tspan x="210" dy="18">0</tspan><animateTransform attributeName="transform" type="translate" from="0 -100" to="0 340" dur="5s" begin="-1s" repeatCount="indefinite"/></text>
+      <text x="1000" y="0" opacity="0.22"><tspan x="1000" dy="18">1</tspan><tspan x="1000" dy="18">1</tspan><tspan x="1000" dy="18">0</tspan><tspan x="1000" dy="18">1</tspan><tspan x="1000" dy="18">0</tspan><animateTransform attributeName="transform" type="translate" from="0 -120" to="0 340" dur="7s" begin="-2s" repeatCount="indefinite"/></text>
+      <text x="1080" y="0" opacity="0.15"><tspan x="1080" dy="18">$</tspan><tspan x="1080" dy="18">_</tspan><tspan x="1080" dy="18">0</tspan><tspan x="1080" dy="18">1</tspan><animateTransform attributeName="transform" type="translate" from="0 -100" to="0 340" dur="5.5s" begin="-4s" repeatCount="indefinite"/></text>
+      <text x="1150" y="0" opacity="0.25"><tspan x="1150" dy="18">0</tspan><tspan x="1150" dy="18">1</tspan><tspan x="1150" dy="18">0</tspan><tspan x="1150" dy="18">0</tspan><tspan x="1150" dy="18">1</tspan><tspan x="1150" dy="18">1</tspan><animateTransform attributeName="transform" type="translate" from="0 -140" to="0 340" dur="9s" begin="-5s" repeatCount="indefinite"/></text>
+      <text x="300"  y="0" opacity="0.1"><tspan x="300" dy="18">&lt;</tspan><tspan x="300" dy="18">/</tspan><tspan x="300" dy="18">&gt;</tspan><animateTransform attributeName="transform" type="translate" from="0 -80" to="0 340" dur="10s" begin="-6s" repeatCount="indefinite"/></text>
+      <text x="900"  y="0" opacity="0.1"><tspan x="900" dy="18">#</tspan><tspan x="900" dy="18">!</tspan><tspan x="900" dy="18">/</tspan><animateTransform attributeName="transform" type="translate" from="0 -80" to="0 340" dur="11s" begin="-2s" repeatCount="indefinite"/></text>
+    </g>
+
+    <!-- prompt -->
+    <text x="600" y="92" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="16" fill="#00FF41" opacity="0.75" letter-spacing="2">victor@luanda:~$ ./hello --world</text>
+
+    <!-- name with glitch -->
+    <g font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="800" font-size="72" text-anchor="middle" letter-spacing="3">
+      <text x="600" y="172" fill="#FF2E63" opacity="0.6">VICTOR KANGOMBE
+        <animate attributeName="x" values="600;596;600;603;600;600" keyTimes="0;0.02;0.04;0.06;0.08;1" dur="5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.7;0;0.7;0;0" keyTimes="0;0.02;0.04;0.06;0.08;1" dur="5s" repeatCount="indefinite"/>
+      </text>
+      <text x="600" y="172" fill="#08F7FE" opacity="0.6">VICTOR KANGOMBE
+        <animate attributeName="x" values="600;604;600;597;600;600" keyTimes="0;0.02;0.04;0.06;0.08;1" dur="5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.7;0;0.7;0;0" keyTimes="0;0.02;0.04;0.06;0.08;1" dur="5s" repeatCount="indefinite"/>
+      </text>
+      <text x="600" y="172" fill="#FFFFFF" filter="url(#neon)">VICTOR KANGOMBE</text>
+    </g>
+
+    <!-- typed subtitle -->
+    <g clip-path="url(#typeClip)">
+      <text x="600" y="232" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="22" fill="#00FF41" filter="url(#neon)">Software Engineer · Infrastructure &amp; Security</text>
+    </g>
+    <rect x="282" y="214" width="12" height="24" fill="#00FF41">
+      <animate attributeName="x" values="282;282;922;922;282" keyTimes="0;0.08;0.45;0.92;1" dur="9s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.4 0 0.6 1;0 0 1 1;0.4 0 0.6 1"/>
+      <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- tags -->
+    <g font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="13" fill="#8B949E" text-anchor="middle">
+      <text x="600" y="280">[ backend ] · [ devops ] · [ monitoring ] · [ security ] · [ luanda, angola ]</text>
+    </g>
+
+    <!-- scanline -->
+    <rect x="0" y="-60" width="1200" height="60" fill="url(#scan)">
+      <animate attributeName="y" from="-60" to="320" dur="3.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="1" y="1" width="1198" height="318" rx="17" fill="none" stroke="#00FF41" stroke-opacity="0.35" stroke-width="2">
+    <animate attributeName="stroke-opacity" values="0.15;0.55;0.15" dur="3s" repeatCount="indefinite"/>
+  </rect>
+</svg>

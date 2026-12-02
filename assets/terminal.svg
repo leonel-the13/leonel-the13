@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="368" viewBox="0 0 900 368">
+<defs><clipPath id="c0"><rect x="181.0" y="60" height="24" width="0"><animate attributeName="width" values="0;0;58;58;0" keyTimes="0;0.0425;0.0735;0.96;1" dur="20.0s" repeatCount="indefinite"/></rect></clipPath><clipPath id="c2"><rect x="181.0" y="110" height="24" width="0"><animate attributeName="width" values="0;0;130;130;0" keyTimes="0;0.1260;0.1850;0.96;1" dur="20.0s" repeatCount="indefinite"/></rect></clipPath><clipPath id="c8"><rect x="181.0" y="260" height="24" width="0"><animate attributeName="width" values="0;0;103;103;0" keyTimes="0;0.3075;0.3560;0.96;1" dur="20.0s" repeatCount="indefinite"/></rect></clipPath>
+<linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#21262D"/><stop offset="1" stop-color="#161B22"/></linearGradient>
+<filter id="sh" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#00FF41" flood-opacity="0.18"/></filter>
+</defs>
+<rect x="8" y="8" width="884" height="352" rx="12" fill="#0D1117" stroke="#30363D" filter="url(#sh)"/>
+<path d="M8 20a12 12 0 0 1 12-12h860a12 12 0 0 1 12 12v24H8z" fill="url(#bar)"/>
+<circle cx="32" cy="26" r="6" fill="#FF5F56"/><circle cx="52" cy="26" r="6" fill="#FFBD2E"/><circle cx="72" cy="26" r="6" fill="#27C93F"/>
+<text x="450" y="31" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="13" fill="#8B949E">victor@luanda — zsh — 120×32</text>
+<g font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="15" xml:space="preserve">
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.0300;0.0305;0.96;1" dur="20.0s" repeatCount="indefinite"/><text x="28" y="78"><tspan fill="#00FF41">victor@luanda</tspan><tspan fill="#8B949E">:</tspan><tspan fill="#58A6FF">~</tspan><tspan fill="#8B949E">$ </tspan></text></g>
+<text x="181.0" y="78" fill="#FFFFFF" clip-path="url(#c0)">whoami</text>
+<text x="28" y="103" opacity="0"><tspan fill="#FFFFFF">victor-kangombe</tspan><tspan fill="#C9D1D9"> — software engineer · luanda, angola 🇦🇴</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.0960;0.1035;0.96;1" dur="20.0s" repeatCount="indefinite"/></text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.1135;0.1140;0.96;1" dur="20.0s" repeatCount="indefinite"/><text x="28" y="128"><tspan fill="#00FF41">victor@luanda</tspan><tspan fill="#8B949E">:</tspan><tspan fill="#58A6FF">~</tspan><tspan fill="#8B949E">$ </tspan></text></g>
+<text x="181.0" y="128" fill="#FFFFFF" clip-path="url(#c2)">cat about.yaml</text>
+<text x="28" y="153" opacity="0"><tspan fill="#FF7B72">role:     </tspan><tspan fill="#C9D1D9">Software Engineer @ C Software &amp; Solutions</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2075;0.2150;0.96;1" dur="20.0s" repeatCount="indefinite"/></text>
+<text x="28" y="178" opacity="0"><tspan fill="#FF7B72">studying: </tspan><tspan fill="#C9D1D9">42 Luanda Advanced (DevOps &amp; Security) · ISPTEC</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2250;0.2325;0.96;1" dur="20.0s" repeatCount="indefinite"/></text>
+<text x="28" y="203" opacity="0"><tspan fill="#FF7B72">building: </tspan><tspan fill="#C9D1D9">Beeznoo — equipment rentals for Luanda 🐝</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2425;0.2500;0.96;1" dur="20.0s" repeatCount="indefinite"/></text>
+<text x="28" y="228" opacity="0"><tspan fill="#FF7B72">loves:    </tspan><tspan fill="#79C0FF">[APIs, containers, dashboards, CTFs]</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2600;0.2675;0.96;1" dur="20.0s" repeatCount="indefinite"/></text>
+<text x="28" y="253" opacity="0"><tspan fill="#FF7B72">open_to:  </tspan><tspan fill="#A5D6FF">security · infrastructure · backend</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2775;0.2850;0.96;1" dur="20.0s" repeatCount="indefinite"/></text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2950;0.2955;0.96;1" dur="20.0s" repeatCount="indefinite"/><text x="28" y="278"><tspan fill="#00FF41">victor@luanda</tspan><tspan fill="#8B949E">:</tspan><tspan fill="#58A6FF">~</tspan><tspan fill="#8B949E">$ </tspan></text></g>
+<text x="181.0" y="278" fill="#FFFFFF" clip-path="url(#c8)">echo $MOTTO</text>
+<text x="28" y="303" opacity="0"><tspan fill="#00FF41">Write code that works — then make it observable, secure and real.</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.3785;0.3860;0.96;1" dur="20.0s" repeatCount="indefinite"/></text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.4060;0.4065;0.96;1" dur="20.0s" repeatCount="indefinite"/><text x="28" y="334"><tspan fill="#00FF41">victor@luanda</tspan><tspan fill="#8B949E">:</tspan><tspan fill="#58A6FF">~</tspan><tspan fill="#8B949E">$ </tspan></text><rect x="183.0" y="319" width="9" height="18" fill="#00FF41"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect></g>
+</g>
+</svg>
