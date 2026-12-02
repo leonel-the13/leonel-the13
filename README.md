@@ -181,6 +181,12 @@ Campaign website for the AE-ISPTEC 2026–2028 student union elections — desig
 <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=leonel-the13&theme=github_dark" />
 <img height="165" src="https://streak-stats.demolab.com?user=leonel-the13&theme=chartreuse-dark&background=0D1117&hide_border=true" />
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/leonel-the13/leonel-the13/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/leonel-the13/leonel-the13/output/github-snake.svg" />
+  <img alt="contribution snake" width="100%" src="https://raw.githubusercontent.com/leonel-the13/leonel-the13/output/github-snake-dark.svg" />
+</picture>
+
 </div>
 
 <p align="center"><img src="./assets/divider.svg" width="100%"/></p>
