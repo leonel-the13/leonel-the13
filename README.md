@@ -94,7 +94,7 @@ Write code that works — then make it observable, secure and ready for real use
 </tr>
 </table>
 
-<sub>🎖️ Also finalist at the <b>FTL Tourism Hackathon</b> (UNDP Angola bootcamp), where <b>Wenda</b> was born.</sub>
+<sub>🎖️ Also finalist at the <b>FTL Tourism Hackathon</b> (UNDP Angola bootcamp).</sub>
 
 </div>
 
@@ -123,15 +123,7 @@ A skills lab for ISPTEC students: learning tracks, practice rooms graded on the 
 </td>
 </tr>
 <tr>
-<td valign="top">
-
-### 🧭 [Wenda](https://wenda-plataform.vercel.app)
-AI-powered tourism platform to help Angolans discover Angola first — smart recommendations and custom itineraries. Born at the UNDP / FTL bootcamp.
-
-[![live](https://img.shields.io/badge/live-wenda-00FF41?style=flat-square&labelColor=0D1117)](https://wenda-plataform.vercel.app)
-
-</td>
-<td valign="top">
+<td width="50%" valign="top">
 
 ### 💉 [Kamba Saúde](https://kamba-saude.vercel.app)
 Child vaccination tracking that reaches everyone: **web, mobile and USSD** (no internet needed). Built at the PMI Angola Hackathon.
@@ -139,9 +131,7 @@ Child vaccination tracking that reaches everyone: **web, mobile and USSD** (no i
 [![live](https://img.shields.io/badge/live-kamba--saude-00FF41?style=flat-square&labelColor=0D1117)](https://kamba-saude.vercel.app)
 
 </td>
-</tr>
-<tr>
-<td valign="top">
+<td width="50%" valign="top">
 
 ### 🛡️ [Athena](https://athena-seven-chi.vercel.app)
 Smart personal safety for women in Angola.
@@ -149,7 +139,9 @@ Smart personal safety for women in Angola.
 [![live](https://img.shields.io/badge/live-athena-00FF41?style=flat-square&labelColor=0D1117)](https://athena-seven-chi.vercel.app)
 
 </td>
-<td valign="top">
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### 🌱 [AgroVigia](https://agrovigia.vercel.app)
 A monitoring dashboard for agriculture.
@@ -157,9 +149,7 @@ A monitoring dashboard for agriculture.
 [![live](https://img.shields.io/badge/live-agrovigia-00FF41?style=flat-square&labelColor=0D1117)](https://agrovigia.vercel.app)
 
 </td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
 ### 🗳️ [Lúmen](https://lumenao.tech)
 Campaign website for the AE-ISPTEC 2026–2028 student union elections — design and development.
